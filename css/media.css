@@ -1,0 +1,327 @@
+@media screen and (min-width: 768px) {
+  .hero .now {
+    padding: 12px 14px;
+  }
+  .hero h1 {
+    font-size: 80px;
+  }
+  .hero .btn {
+    padding: 22px 34px;
+  }
+  .article .box-text h2 {
+    font-size: 38px;
+  }
+  .article .now {
+    display: inline-block;
+    padding: 8px 20px;
+    background-color: #000;
+    box-shadow: 3px 3px 0 rgba(0, 0, 0, 1);
+    border: 2px solid #000;
+    color: #fff;
+    margin-block: 18px 18px;
+    transform: rotate(2deg);
+    font-size: 14.25px;
+    font-weight: 700;
+  }
+  .article .info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .article .info span {
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .article .content h3 {
+    font-size: 24px;
+  }
+  .article .content p {
+    font-size: 17.75px;
+  }
+  .article .section2 h2 {
+    font-size: 30px;
+  }
+  .article .cat {
+    padding: 15px 14px;
+  }
+  .article .trend-item p {
+    font-size: 15.25px;
+    padding-top: 2px;
+  }
+  .article .num {
+    font-size: 34px;
+  }
+  .article .trend-item h4 {
+    font-size: 18px;
+  }
+  .authors-head h2 {
+    font-size: 44px;
+  }
+  .authors-head p {
+    font-size: 20.5px;
+    font-weight: 700;
+  }
+  .authors .desc {
+    margin-bottom: 28px;
+    font-size: 17.5px;
+  }
+  .authors .job {
+    margin: 8px 0 14px;
+    font-size: 16px;
+  }
+  .authors .author-card h3 {
+    font-size: 28px;
+  }
+  .join .line {
+    margin-bottom: 30px;
+  }
+  .join .icon {
+    width: 50px;
+    height: 50px;
+  }
+  .join h4 {
+    font-size: 30.5px;
+  }
+  .part2 .card p {
+    font-size: 18px;
+  }
+  .part2 .user h4 {
+    font-size: 18px;
+  }
+  .part2 .user span {
+    font-size: 14px;
+  }
+  .part2 .user img {
+    width: 50px;
+    height: 50px;
+  }
+  .about p {
+    font-size: 18px;
+    font-weight: 400;
+    padding-top: 15px;
+  }
+  .footer .cut {
+    flex-direction: row;
+    gap: 40px;
+  }
+  .footer .line {
+    margin-top: 40px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .article .image {
+    width: 160px;
+  }
+  .article .image img {
+    object-fit: cover;
+  }
+  .footer .container {
+    flex-wrap: wrap;
+  }
+  .about {
+    width: 100%;
+  }
+  .home,
+  .news {
+    width: 47.5%;
+  }
+}
+@media screen and (min-width: 1024px) {
+  .container {
+    width: 94%;
+    margin: auto;
+  }
+  .hero .container {
+    flex-direction: row;
+    gap: 60px;
+  }
+  .hero .hero-text {
+    width: 50%;
+  }
+  .hero .card {
+    align-self: center;
+    width: 50%;
+    transform: rotate(2deg);
+  }
+  .hero .last {
+    width: auto;
+    height: 380px;
+  }
+  .article .container {
+    flex-direction: row;
+    gap: 15px;
+  }
+  .article {
+    padding-bottom: 80px;
+  }
+  .article .box1 {
+    flex-direction: row;
+    gap: 20px;
+  }
+  .article .boxes {
+    width: 70%;
+  }
+  .article .content {
+    width: 100%;
+  }
+  .article .image {
+    width: 40%;
+    height: 110px;
+  }
+  .article .image img {
+    height: 100%;
+    display: block;
+    object-fit: cover;
+  }
+  .article .now {
+    display: inline-block;
+    padding: 8px 14px;
+    font-size: 12.75px;
+  }
+  .box-text {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+  }
+  .article .section2 {
+    position: sticky;
+    top: -18px;
+    align-self: flex-start;
+  }
+  .article .box-btn {
+    margin-top: 30px;
+  }
+  .authors .authors-cards {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .author-card {
+    width: 48%;
+  }
+  .join-text {
+    flex-direction: row;
+    gap: 24px;
+  }
+  .join .box-btn {
+    width: 80%;
+    font-size: 24px;
+  }
+  .part1 {
+    align-self: center;
+  }
+
+  .footer .container {
+    display: flex;
+    gap: 40px;
+    flex-wrap: nowrap;
+  }
+
+  .about {
+    flex: 3;
+  }
+
+  .home {
+    flex: 1;
+  }
+  .news {
+    margin-left: 10px;
+    flex: 2.9;
+  }
+  .footer-bottom {
+    padding-block: 20px 60px;
+    padding-inline: 30px;
+  }
+  .footer-bottom .links a {
+    font-size: 18px;
+  }
+  .footer-bottom p {
+    font-size: 18px;
+  }
+}
+@media screen and (min-width: 1280px) {
+  .nav {
+    width: 84%;
+  }
+  .container {
+    width: 83%;
+  }
+  .footer-bottom {
+    padding-block: 20px 60px;
+    padding-inline: 132px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+  }
+  .footer .line {
+  background: #fff;
+  transform: rotate(0);
+  height: 3px;
+  width: 82%;
+}
+  .nav .menu {
+    display: none;
+  }
+  .nav .menu-list,
+  .btn {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    padding: 0;
+  }
+  .nav .menu-list li {
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .nav a {
+    text-decoration: none;
+    color: #000;
+  }
+  .nav .container {
+    justify-content: space-between;
+    display: flex;
+  }
+  .nav .btn {
+    border: 2px solid #000;
+    color: #000;
+    background-color: #ffd15b;
+    padding: 8px 14px;
+    border-radius: 16px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .btn:hover {
+    transform: translate(1px, 2px);
+  }
+  .list:hover {
+    color: #ff7a50;
+  }
+  .star {
+    color: #d1d5dc;
+  }
+  .authors .authors-cards {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+  }
+  .author-card {
+    width: 30%;
+  }
+
+  .article .info {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+
+  }
+  .article .image {
+    width: 25%;
+    height: 124px;
+  }
+    .article .box-btn {
+      font-size: 20px;
+  }
+
+}
